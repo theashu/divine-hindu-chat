@@ -3,3 +3,9 @@
 .env
 backend/ChatBackend/.env
 **/.env
+
+# Node modules and build directories
+node_modules/
+build/
+frontend/*/node_modules/
+frontend/*/build/
