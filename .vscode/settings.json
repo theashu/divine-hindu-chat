@@ -1,0 +1,306 @@
+{
+  // Disable ALL IntelliSense/Auto-suggestions completely
+  "editor.quickSuggestions": {
+    "comments": "off",
+    "strings": "off",
+    "other": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.tabCompletion": "off",
+  "editor.wordBasedSuggestions": "off",
+  "editor.parameterHints.enabled": false,
+  "editor.hover.enabled": false,
+  "editor.suggest.showWords": false,
+  "editor.suggest.showSnippets": false,
+  "editor.suggest.showClasses": false,
+  "editor.suggest.showFunctions": false,
+  "editor.suggest.showVariables": false,
+  "editor.suggest.showProperties": false,
+  "editor.suggest.showMethods": false,
+  "editor.suggest.showKeywords": false,
+  "editor.suggest.showColors": false,
+  "editor.suggest.showFiles": false,
+  "editor.suggest.showReferences": false,
+  "editor.suggest.showFolders": false,
+  "editor.suggest.showTypeParameters": false,
+  "editor.suggest.showUnits": false,
+  "editor.suggest.showValues": false,
+  "editor.suggest.showConstants": false,
+  "editor.suggest.showEnums": false,
+  "editor.suggest.showFields": false,
+  "editor.suggest.showEvents": false,
+  "editor.suggest.showOperators": false,
+  "editor.suggest.showStructs": false,
+  "editor.suggest.showInterfaces": false,
+  "editor.suggest.showModules": false,
+  "editor.suggest.showText": false,
+  "editor.suggest.showIssues": false,
+  "editor.suggest.showUsers": false,
+  
+  // Enable auto-closing brackets and quotes
+  "editor.autoClosingBrackets": "languageDefined",
+  "editor.autoClosingQuotes": "languageDefined",
+  "editor.autoSurround": "languageDefined",
+  "editor.formatOnType": false,
+  "editor.formatOnPaste": false,
+  "editor.formatOnSave": false,
+  
+  // Disable code actions and suggestions
+  "editor.codeActionsOnSave": {},
+  "editor.suggestSelection": "first",
+  "editor.snippetSuggestions": "none",
+  "editor.suggest.preview": false,
+  "editor.suggest.showStatusBar": false,
+  
+  // Disable language-specific features
+  "javascript.suggest.enabled": false,
+  "javascript.suggest.autoImports": false,
+  "typescript.suggest.enabled": false,
+  "typescript.suggest.autoImports": false,
+  "python.analysis.autoImportCompletions": false,
+  "python.analysis.completeFunctionParens": false,
+  "python.analysis.completion.completeFunctionParens": false,
+  
+  // Disable inline suggestions (GitHub Copilot, Cursor AI, etc.)
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "cursor.cpp.disabledLanguages": ["*"],
+  
+  // Cursor-specific AI settings to disable
+  "cursor.ai.enabled": false,
+  "cursor.chat.enabled": false,
+  "cursor.composer.enabled": false,
+  "cursor.autocomplete.enabled": false,
+  "cursor.suggestions.enabled": false,
+  "cursor.ai.autocomplete": false,
+  "cursor.ai.inlineSuggestions": false,
+  "cursor.ai.contextualSuggestions": false,
+  
+  // Disable AI-powered features
+  "editor.suggest.showInlineDetails": false,
+  "editor.suggest.localityBonus": false,
+  "editor.suggest.shareSuggestSelections": false,
+  "editor.suggest.snippetsPreventQuickSuggestions": true,
+  
+  // Disable bracket pair colorization and other visual aids
+  "editor.bracketPairColorization.enabled": false,
+  "editor.guides.bracketPairs": false,
+  
+  // Additional settings to prevent any code appearing
+  "editor.suggest.maxVisibleSuggestions": 0,
+  "editor.suggest.filterGraceful": false,
+  "editor.suggest.showIcons": false,
+  "editor.suggest.showDeprecated": false,
+  "editor.suggest.enabled": false,
+  "editor.suggest.suggestSelection": "never",
+  "editor.suggest.showStatusBar": false,
+  "editor.suggest.delay": 999999,
+  "editor.suggest.localityBonus": false,
+  "editor.suggest.shareSuggestSelections": false,
+  "editor.suggest.snippetsPreventQuickSuggestions": true,
+  "editor.suggest.preview": false,
+  "editor.suggest.showInlineDetails": false,
+  
+  // Disable ALL diagnostics, linting, and error underlines
+  "editor.renderValidationDecorations": "off",
+  "editor.renderLineHighlight": "none",
+  "problems.showCurrentInStatus": false,
+  "problems.decorations.enabled": false,
+  
+  // Disable Python language server diagnostics (Pylance/Pyright)
+  "python.analysis.diagnosticMode": "off",
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportGeneralTypeIssues": "none",
+    "reportOptionalMemberAccess": "none",
+    "reportOptionalSubscript": "none",
+    "reportPrivateImportUsage": "none",
+    "reportUnboundVariable": "none",
+    "reportUndefinedVariable": "none",
+    "reportMissingImports": "none",
+    "reportMissingTypeStubs": "none",
+    "reportUnusedImport": "none",
+    "reportUnusedClass": "none",
+    "reportUnusedFunction": "none",
+    "reportUnusedVariable": "none",
+    "reportDuplicateImport": "none",
+    "reportWildcardImportFromLibrary": "none",
+    "reportOptionalIterable": "none",
+    "reportOptionalContextManager": "none",
+    "reportOptionalOperand": "none",
+    "reportUntypedFunctionDecorator": "none",
+    "reportUntypedClassDecorator": "none",
+    "reportUntypedBaseClass": "none",
+    "reportUntypedNamedTuple": "none",
+    "reportPrivateUsage": "none",
+    "reportConstantRedefinition": "none",
+    "reportIncompatibleMethodOverride": "none",
+    "reportIncompatibleVariableOverride": "none",
+    "reportInconsistentConstructor": "none",
+    "reportOverlappingOverload": "none",
+    "reportMissingSuperCall": "none",
+    "reportUninitializedInstanceVariable": "none",
+    "reportInvalidStringEscapeSequence": "none",
+    "reportUnknownParameterType": "none",
+    "reportUnknownArgumentType": "none",
+    "reportUnknownLambdaType": "none",
+    "reportUnknownVariableType": "none",
+    "reportUnknownMemberType": "none",
+    "reportMissingParameterType": "none",
+    "reportMissingTypeArgument": "none",
+    "reportInvalidTypeVarUse": "none",
+    "reportCallInDefaultInitializer": "none",
+    "reportUnnecessaryIsInstance": "none",
+    "reportUnnecessaryCast": "none",
+    "reportUnnecessaryComparison": "none",
+    "reportAssertAlwaysTrue": "none",
+    "reportSelfClsParameterName": "none",
+    "reportImplicitStringConcatenation": "none",
+    "reportUnusedCallResult": "none",
+    "reportUnusedExpression": "none",
+    "reportUnnecessaryContains": "none",
+    "reportUnnecessaryTypeIgnoreComment": "none",
+    "reportMatchNotExhaustive": "none",
+    "reportShadowedImports": "none",
+    "reportRedeclaration": "none",
+    "reportIncompatibleMethodOverride": "none",
+    "reportIncompatibleVariableOverride": "none",
+    "reportInconsistentConstructor": "none",
+    "reportOverlappingOverload": "none",
+    "reportMissingSuperCall": "none",
+    "reportUninitializedInstanceVariable": "none",
+    "reportInvalidStringEscapeSequence": "none",
+    "reportUnknownParameterType": "none",
+    "reportUnknownArgumentType": "none",
+    "reportUnknownLambdaType": "none",
+    "reportUnknownVariableType": "none",
+    "reportUnknownMemberType": "none",
+    "reportMissingParameterType": "none",
+    "reportMissingTypeArgument": "none",
+    "reportInvalidTypeVarUse": "none",
+    "reportCallInDefaultInitializer": "none",
+    "reportUnnecessaryIsInstance": "none",
+    "reportUnnecessaryCast": "none",
+    "reportUnnecessaryComparison": "none",
+    "reportAssertAlwaysTrue": "none",
+    "reportSelfClsParameterName": "none",
+    "reportImplicitStringConcatenation": "none",
+    "reportUnusedCallResult": "none",
+    "reportUnusedExpression": "none",
+    "reportUnnecessaryContains": "none",
+    "reportUnnecessaryTypeIgnoreComment": "none",
+    "reportMatchNotExhaustive": "none",
+    "reportShadowedImports": "none",
+    "reportRedeclaration": "none"
+  },
+  "python.analysis.autoSearchPaths": false,
+  "python.analysis.diagnosticSeverityOverrides": {},
+  "python.linting.enabled": false,
+  "python.linting.pylintEnabled": false,
+  "python.linting.flake8Enabled": false,
+  "python.linting.mypyEnabled": false,
+  "python.linting.pycodestyleEnabled": false,
+  "python.linting.prospectorEnabled": false,
+  "python.linting.pydocstyleEnabled": false,
+  "python.linting.pylamaEnabled": false,
+  "python.linting.banditEnabled": false,
+  "python.linting.ruffEnabled": false,
+  
+  // Disable all language servers and diagnostics
+  "python.languageServer": "None",
+  "python.analysis.disabled": true,
+  "python.analysis.stubPath": "",
+  
+  // Disable error squiggles completely
+  "editor.semanticHighlighting.enabled": false,
+  "editor.codeLens": false,
+  "editor.lightbulb.enabled": "off",
+  "editor.linkedEditing": false,
+  "editor.breadcrumbs.enabled": false,
+  
+  // Completely disable all language servers and IntelliSense providers
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "typescript.suggest.enabled": false,
+  "typescript.validate.enable": false,
+  "javascript.validate.enable": false,
+  "javascript.suggest.enabled": false,
+  
+  // Disable all extension contributions to suggestions
+  "extensions.ignoreRecommendations": true,
+  "extensions.autoCheckUpdates": false,
+  
+  // Force disable all suggestion providers
+  "editor.suggest.showStatusBar": false,
+  "editor.suggestWidgetDetailsVisible": false,
+  "editor.suggestWidgetShowDetails": false,
+  "editor.suggestWidgetSelectedItem": "first",
+  "editor.suggestWidgetSelectedItemBackground": "transparent",
+  
+  // Disable IntelliCode and AI features
+  "vsintellicode.modify.editor.suggestSelection": "disabled",
+  "vsintellicode.features.python.deepLearning": "disabled",
+  
+  // Completely turn off suggestion widget
+  "editor.suggestWidget.enabled": false,
+  "editor.suggestWidget.showStatusBar": false,
+  
+  // Disable ALL extension-based suggestions
+  "[python]": {
+    "editor.suggest.enabled": false,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    },
+    "editor.wordBasedSuggestions": "off",
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.tabCompletion": "off"
+  },
+  "[javascript]": {
+    "editor.suggest.enabled": false,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  "[typescript]": {
+    "editor.suggest.enabled": false,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  
+  // Nuclear option: Disable all suggestions completely
+  "editor.suggest.enabled": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.tabCompletion": "off",
+  "editor.inlineSuggest.enabled": false,
+  
+  // Disable Cursor AI completely
+  "cursor.general.enableAutocomplete": false,
+  "cursor.general.enableInlineSuggestions": false,
+  "cursor.general.enableCodeActions": false,
+  
+  // Additional Cursor-specific settings
+  "cursor.autocomplete.enabled": false,
+  "cursor.inlineSuggest.enabled": false,
+  "cursor.ai.enabled": false,
+  "cursor.chat.enabled": false,
+  "cursor.composer.enabled": false,
+  
+  // Disable all AI-powered completions
+  "editor.suggest.showStatusBar": false,
+  "editor.suggestWidget.enabled": false,
+  "editor.inlineSuggest.enabled": false
+}
+
